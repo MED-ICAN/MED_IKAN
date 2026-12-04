@@ -2,7 +2,7 @@
 
 client_id = "a6d7cc15a10e2285fc649f0a2332222e"
 name = "fit-spec-chart"
-application_url = "https://example.com"
+application_url = "https://medikan-production.up.railway.app"
 embedded = true
 
 [build]
@@ -15,9 +15,9 @@ scopes = "read_products,write_products,write_metaobjects,write_metaobject_defini
 
 [auth]
 redirect_urls = [
-  "https://example.com/auth/callback",
-  "https://example.com/auth/shopify/callback",
-  "https://example.com/api/auth/callback"
+  "https://medikan-production.up.railway.app/auth/callback",
+  "https://medikan-production.up.railway.app/auth/shopify/callback",
+  "https://medikan-production.up.railway.app/api/auth/callback"
 ]
 
 [webhooks]
@@ -26,6 +26,10 @@ api_version = "2026-04"
   [[webhooks.subscriptions]]
   topics = [ "products/create" ]
   uri = "/webhooks/products/create"
+
+  [[webhooks.subscriptions]]
+  compliance_topics = [ "customers/data_request", "customers/redact", "shop/redact" ]
+  uri = "/webhooks"
 
 [product.metafields.app.demo_info]
 type = "single_line_text_field"
