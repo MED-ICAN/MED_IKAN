@@ -156,7 +156,7 @@
     {% when "snowboard" %}
       {% if is_binding %}{% assign chart_subtitle = "Match your snowboard boot size to binding chassis & highback fit" %}{% elsif is_ski_only %}{% assign chart_subtitle = "Recommended ski length (cm) by skier height & weight" %}{% else %}{% assign chart_subtitle = "Board/ski length, effective edge & rider fit reference" %}{% endif %}
     {% when "sandals" %}{% assign chart_subtitle = "US, UK & EU conversion, footbed length & strap/forefoot width" %}
-    {% when "slippers" %}{% assign chart_subtitle = "Cozy holiday warmth ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â US, UK & EU sizing, foot length & plush lining fit" %}
+    {% when "slippers" %}{% assign chart_subtitle = "Cozy holiday warmth ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â US, UK & EU sizing, foot length & plush lining fit" %}
     {% when "shoes" %}{% assign chart_subtitle = "US, UK & EU half-size conversion, foot length & forefoot width" %}
     {% when "boots" %}{% assign chart_subtitle = "US, UK & EU half-size conversion, foot length & trail last width" %}
     {% else %}
@@ -194,22 +194,22 @@
 {% elsif resolved_theme == "gloves" %}
   {% assign resolved_fit_tip = "Pro Fit Tip: Leave ~0.5 cm of air at the fingertips so insulation traps warmth; size up if wearing liner gloves underneath." %}
 {% elsif resolved_theme == "snow_helmets" %}
-  {% assign resolved_fit_tip = "Pro Fit Tip: Measure ~2 cm above your eyebrowsÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âa snow helmet should sit snug with minimal goggle gap; size up if wearing a thick balaclava." %}
+  {% assign resolved_fit_tip = "Pro Fit Tip: Measure ~2 cm above your eyebrowsÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âa snow helmet should sit snug with minimal goggle gap; size up if wearing a thick balaclava." %}
 {% elsif resolved_theme == "helmets" %}
-  {% assign resolved_fit_tip = "Pro Fit Tip: Measure ~2 cm above your eyebrowsÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âthe helmet should sit level without wobbling when you shake your head." %}
+  {% assign resolved_fit_tip = "Pro Fit Tip: Measure ~2 cm above your eyebrowsÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âthe helmet should sit level without wobbling when you shake your head." %}
 {% elsif is_shorts %}
   {% assign resolved_fit_tip = "Pro Fit Tip: Between waist sizes? Size up for a relaxed fit and extra thigh movement." %}
 {% elsif is_snow_pant %}
   {% assign resolved_fit_tip = "Pro Fit Tip: Size up if you wear padded impact shorts or heavyweight thermal base layers underneath." %}
 {% elsif is_bottoms %}
-  {% assign resolved_fit_tip = "Pro Fit Tip: Between waist sizes? Size up for comfortÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âor match your favorite pair's flat waist and inseam." %}
+  {% assign resolved_fit_tip = "Pro Fit Tip: Between waist sizes? Size up for comfortÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âor match your favorite pair's flat waist and inseam." %}
 {% elsif resolved_theme == "snow_boots" %}
-  {% assign resolved_fit_tip = "Pro Fit Tip: New liners pack out ~0.5 cm after 3ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“5 days on snowÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âtoes should lightly graze the front when standing upright." %}
+  {% assign resolved_fit_tip = "Pro Fit Tip: New liners pack out ~0.5 cm after 3ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ5 days on snowÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âtoes should lightly graze the front when standing upright." %}
 {% elsif resolved_theme == "snowboard" %}
   {% if is_binding %}
     {% assign resolved_fit_tip = "Pro Fit Tip: On the border between binding sizes? Size down for snappier heel-to-toe response; size up for bulkier insulated boots." %}
   {% elsif is_ski_only %}
-    {% assign resolved_fit_tip = "Pro Fit Tip: Size down 3ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“5 cm for quick tree turns and park play; size up 3ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“5 cm for high-speed stability and deep powder." %}
+    {% assign resolved_fit_tip = "Pro Fit Tip: Size down 3ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ5 cm for quick tree turns and park play; size up 3ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ5 cm for high-speed stability and deep powder." %}
   {% else %}
     {% assign resolved_fit_tip = "Pro Fit Tip: Size down for agile park/tree riding; size up for high-speed carving and deeper powder float." %}
   {% endif %}
@@ -309,7 +309,7 @@
           <rect x="20" y="59" width="8" height="7.5" rx="1.5" fill="#38bdf8" stroke="#f0f9ff" stroke-width="0.9"/>
         </g>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-gloves">ÃƒÂ°Ã…Â¸Ã‚Â§Ã‚Â¤ GLOVES &amp; MITTENS FIT</div>
+      <div class="fsc-scenic-badge fsc-badge-gloves">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â§Ãƒâ€šÃ‚Â¤ GLOVES &amp; MITTENS FIT</div>
     </div>
     </div>
     </div>
@@ -336,7 +336,7 @@
           <path d="M30,65 L44,82 L58,65" fill="none" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/>
         </g>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-snow-helmets">ÃƒÂ¢Ã‚ÂÃ¢â‚¬Å¾ÃƒÂ¯Ã‚Â¸Ã‚ÂÃƒÂ¢Ã¢â‚¬ÂºÃ‚Â·ÃƒÂ¯Ã‚Â¸Ã‚Â SNOW &amp; SKI HELMETS</div>
+      <div class="fsc-scenic-badge fsc-badge-snow-helmets">ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚ÂÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚ÂÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚ÂºÃƒâ€šÃ‚Â·ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â SNOW &amp; SKI HELMETS</div>
     </div>
   {% elsif resolved_theme == "helmets" %}
     <div class="fsc-scenic-header" aria-hidden="true">
@@ -354,7 +354,7 @@
         </g>
         <rect x="0" y="96" width="720" height="14" fill="#090d16"/>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-helmets">ÃƒÂ°Ã…Â¸Ã‚ÂªÃ¢â‚¬â€œ HELMETS, CAPS &amp; HEADWEAR</div>
+      <div class="fsc-scenic-badge fsc-badge-helmets">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚ÂªÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ HELMETS, CAPS &amp; HEADWEAR</div>
     </div>
   {% elsif resolved_theme == "sandals" %}
     <div class="fsc-scenic-header" aria-hidden="true">
@@ -370,7 +370,7 @@
           <circle cx="34" cy="38" r="2" fill="#fffbeb"/><circle cx="44" cy="37" r="2" fill="#fffbeb"/><circle cx="54" cy="38" r="2" fill="#fffbeb"/>
         </g>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-sandals">ÃƒÂ¢Ã‹Å“Ã¢â€šÂ¬ÃƒÂ¯Ã‚Â¸Ã‚Â SANDALS, CLOGS &amp; OPEN OUTDOOR</div>
+      <div class="fsc-scenic-badge fsc-badge-sandals">ÃƒÆ’Ã‚Â¢Ãƒâ€¹Ã…â€œÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â SANDALS, CLOGS &amp; OPEN OUTDOOR</div>
     </div>
   {% elsif resolved_theme == "slippers" %}
     <div class="fsc-scenic-header fsc-scene-holiday" aria-hidden="true">
@@ -393,7 +393,7 @@
         <rect x="0" y="102" width="720" height="14" fill="#450a0a"/>
         <line x1="0" y1="109" x2="720" y2="109" stroke="#fde68a" stroke-width="2" stroke-dasharray="7 5"/>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-slippers">ÃƒÂ°Ã…Â¸Ã…Â½Ã¢â‚¬Å¾ COZY HOLIDAY &amp; INDOOR FIT</div>
+      <div class="fsc-scenic-badge fsc-badge-slippers">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ COZY HOLIDAY &amp; INDOOR FIT</div>
     </div>
   {% elsif resolved_theme == "snow_boots" %}
     <div class="fsc-scenic-header" aria-hidden="true">
@@ -409,7 +409,7 @@
         <g transform="translate(515,22)"><path d="M12,10 H36 V34 L66,44 C70,46 72,49 72,53 V58 H12 Z" fill="#d97706" stroke="#fef3c7" stroke-width="2.2" stroke-linejoin="round"/><rect x="10" y="58" width="64" height="7" rx="3" fill="#1c1917"/></g>
         <line x1="410" y1="0" x2="310" y2="110" stroke="#fff" stroke-width="4" opacity="0.92"/>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-snow-boots">ÃƒÂ¢Ã‚ÂÃ¢â‚¬Å¾ÃƒÂ¯Ã‚Â¸Ã‚Â SNOW / ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â¾ BOOT HYBRID</div>
+      <div class="fsc-scenic-badge fsc-badge-snow-boots">ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚ÂÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â SNOW / ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â¥Ãƒâ€šÃ‚Â¾ BOOT HYBRID</div>
     </div>
   {% elsif resolved_theme == "snowboard" %}
     <div class="fsc-scenic-header" aria-hidden="true">
@@ -421,7 +421,7 @@
         <polygon points="435,110 585,34 730,110" fill="#1e3a8a"/><polygon points="585,34 553,62 571,58 585,68 600,57 617,63" fill="#fff"/>
         <path d="M0,104 Q190,82 370,98 T720,90 L720,110 L0,110 Z" fill="#fff"/>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-snowboard">ÃƒÂ¢Ã‚ÂÃ¢â‚¬Å¾ÃƒÂ¯Ã‚Â¸Ã‚Â SNOW &amp; SKI GEAR SPEC</div>
+      <div class="fsc-scenic-badge fsc-badge-snowboard">ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚ÂÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â SNOW &amp; SKI GEAR SPEC</div>
     </div>
   {% elsif resolved_theme == "shoes" %}
     <div class="fsc-scenic-header" aria-hidden="true">
@@ -436,7 +436,7 @@
           <rect x="6" y="49" width="88" height="9" rx="4.5" fill="#38bdf8"/>
         </g>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-shoes">ÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ…Â¸ RUNNING &amp; EVERYDAY SHOES</div>
+      <div class="fsc-scenic-badge fsc-badge-shoes">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã‹Å“Ãƒâ€¦Ã‚Â¸ RUNNING &amp; EVERYDAY SHOES</div>
     </div>
   {% elsif resolved_theme == "boots" %}
     <div class="fsc-scenic-header" aria-hidden="true">
@@ -447,7 +447,7 @@
         <g transform="translate(495,22)"><path d="M12,10 H36 V34 L66,44 C70,46 72,49 72,53 V58 H12 Z" fill="#92400e" stroke="#fef3c7" stroke-width="2.2"/><rect x="10" y="58" width="64" height="7" rx="3" fill="#1c1917"/></g>
         <path d="M0,98 Q240,78 460,96 T720,88 L720,110 L0,110 Z" fill="#fef3c7"/>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-boots">ÃƒÂ°Ã…Â¸Ã‚Â¥Ã‚Â¾ HIKING &amp; TRAIL BOOTS</div>
+      <div class="fsc-scenic-badge fsc-badge-boots">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â¥Ãƒâ€šÃ‚Â¾ HIKING &amp; TRAIL BOOTS</div>
     </div>
   {% elsif is_bottoms %}
     <div class="fsc-scenic-header" aria-hidden="true">
@@ -466,7 +466,7 @@
         <rect x="0" y="96" width="720" height="14" fill="#431407"/>
         <line x1="0" y1="103" x2="720" y2="103" stroke="#fde68a" stroke-width="2" stroke-dasharray="8 6"/>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-apparel">{% if is_shorts %}ÃƒÂ°Ã…Â¸Ã‚Â©Ã‚Â³ SHORTS &amp; ACTIVE BOTTOMS{% else %}ÃƒÂ°Ã…Â¸Ã¢â‚¬ËœÃ¢â‚¬â€œ PANTS, DENIM &amp; BOTTOMS{% endif %}</div>
+      <div class="fsc-scenic-badge fsc-badge-apparel">{% if is_shorts %}ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â©Ãƒâ€šÃ‚Â³ SHORTS &amp; ACTIVE BOTTOMS{% else %}ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã‹Å“ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ PANTS, DENIM &amp; BOTTOMS{% endif %}</div>
     </div>
   {% else %}
     <div class="fsc-scenic-header" aria-hidden="true">
@@ -485,7 +485,7 @@
         <rect x="0" y="96" width="720" height="14" fill="#431407"/>
         <line x1="0" y1="103" x2="720" y2="103" stroke="#fde68a" stroke-width="2" stroke-dasharray="8 6"/>
       </svg>
-      <div class="fsc-scenic-badge fsc-badge-apparel">ÃƒÂ°Ã…Â¸Ã‚Â§Ã‚Â¥ SWEATERS, JACKETS &amp; APPAREL</div>
+      <div class="fsc-scenic-badge fsc-badge-apparel">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â§Ãƒâ€šÃ‚Â¥ SWEATERS, JACKETS &amp; APPAREL</div>
     </div>
   {% endif %}
   <div class="fsc-body-inner">
@@ -510,7 +510,7 @@
     </div>
     {% if resolved_theme == "slippers" %}
       <div class="fsc-holiday-banner">
-        <span>ÃƒÂ¢Ã…â€œÃ‚Â¨ <strong>Holiday Hearth Comfort</strong> ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Plush fleece-lined warmth &amp; easy slip-on fit for cozy winter mornings.</span>
+        <span>ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã¢â‚¬Å“Ãƒâ€šÃ‚Â¨ <strong>Holiday Hearth Comfort</strong> ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Plush fleece-lined warmth &amp; easy slip-on fit for cozy winter mornings.</span>
       </div>
     {% endif %}
     <div class="fsc-measure-panel" data-fsc-measure-panel hidden>
@@ -585,7 +585,7 @@
         {% endif %}
       </div>
       {% if resolved_fit_tip != blank %}
-        <div class="fsc-fit-tip"><span aria-hidden="true">ÃƒÂ°Ã…Â¸Ã¢â‚¬â„¢Ã‚Â¡</span><span>{{ resolved_fit_tip }}</span></div>
+        <div class="fsc-fit-tip"><span aria-hidden="true">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢Ãƒâ€šÃ‚Â¡</span><span>{{ resolved_fit_tip }}</span></div>
       {% endif %}
     </div>
   </div>
@@ -627,7 +627,7 @@
 >
   {% if display_mode == "modal" %}
     <button type="button" class="fit-spec-trigger-btn" data-fsc-open aria-haspopup="dialog" aria-controls="fit-spec-dialog-{{ block.id }}">
-      <span aria-hidden="true">ÃƒÂ°Ã…Â¸Ã¢â‚¬Å“Ã‚Â</span><span>{{ button_text }}</span>
+      <span aria-hidden="true">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒâ€šÃ‚Â</span><span>{{ button_text }}</span>
     </button>
     <div id="fit-spec-dialog-{{ block.id }}" class="fit-spec-backdrop" data-fsc-backdrop role="dialog" aria-modal="true" aria-label="{{ chart_heading | escape }}" hidden>
       <div class="fit-spec-card fit-spec-modal fsc-theme-{{ resolved_theme }}">
@@ -795,22 +795,22 @@
       snow: `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="currentColor" opacity="0.2"/></svg>`
     };
     const MEASURE_COPY = {
-      gloves: ["Measure your dominant hand with a flexible tapeÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âdo not include the thumb when measuring around the knuckles.", MEASURE_DIAGRAMS.gloves, [
+      gloves: ["Measure your dominant hand with a flexible tapeÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âdo not include the thumb when measuring around the knuckles.", MEASURE_DIAGRAMS.gloves, [
         ["1. Palm Circumference:", "Wrap a measuring tape around the widest part of your palm just below the knuckles, excluding your thumb."],
         ["2. Hand Length:", "Measure straight from the crease at the base of your wrist to the tip of your middle finger."],
         ["3. Liner Allowance:", "If you wear thin merino liner gloves inside mittens or ski gloves, add ~0.5 cm to your measurement."]
       ]],
       helmets: ["Wrap a soft tape measure around the widest part of your head just above your eyebrows and ears.", MEASURE_DIAGRAMS.helmets, [
         ["1. Head Circumference:", "Place the tape ~2 cm (0.8 in) above your eyebrows, passing just above the ears and around the back of the head."],
-        ["2. Goggle & Brow Fit:", "Ensure the front brim sits ~1ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“2 fingers above your eyebrows so your field of view and goggles stay clear."],
+        ["2. Goggle & Brow Fit:", "Ensure the front brim sits ~1ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ2 fingers above your eyebrows so your field of view and goggles stay clear."],
         ["3. Dial & Liner Adjustment:", "If between sizes, size up for room to wear a thin balaclava, cycling cap, or beanie liner."]
       ]],
-      bindings: ["Match your snowboard boot US size directly to the binding chassis rangeÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âcheck heelcup and toe-ramp adjustability.", MEASURE_DIAGRAMS.snow_boots, [
+      bindings: ["Match your snowboard boot US size directly to the binding chassis rangeÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âcheck heelcup and toe-ramp adjustability.", MEASURE_DIAGRAMS.snow_boots, [
         ["1. Boot-to-Binding Match:", "Use your actual snowboard boot size (not street shoe size) to select S, M, L, or XL."],
-        ["2. Toe & Heel Overhang:", "Center your boot on the footbed so toe and heel overhang are balanced (~1.5ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“2 cm)."],
+        ["2. Toe & Heel Overhang:", "Center your boot on the footbed so toe and heel overhang are balanced (~1.5ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ2 cm)."],
         ["3. Highback & Strap Fit:", "Ensure ankle and toe straps center cleanly across your boot without maxing out the ladders."]
       ]],
-      shorts: ["Measure around your natural waist and fullest hip, then check desired short inseam (5 in / 12.7 cm or 7ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“8 in / 17.8ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“20.3 cm).", MEASURE_DIAGRAMS.bottoms, [
+      shorts: ["Measure around your natural waist and fullest hip, then check desired short inseam (5 in / 12.7 cm or 7ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ8 in / 17.8ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ20.3 cm).", MEASURE_DIAGRAMS.bottoms, [
         ["1. Waist:", "Wrap tape snugly around your waist where you wear shorts, keeping one finger of breathing room."],
         ["2. Hip / Thigh:", "Measure around the fullest part of your hips/seat and check thigh clearance for active movement."],
         ["3. Inseam:", "Measure from the crotch seam straight down the inner leg to where you want the hem to hit."]
@@ -823,37 +823,37 @@
       snow_boots: ["Stand on a flat surface in ride socks, measure heel-to-longest-toe in cm for Mondopoint, and check forefoot width/flex.", MEASURE_DIAGRAMS.snow_boots, [
         ["1. Mondo Foot Length:", "Place heel against a wall, mark your longest toe on paper, and measure in cm (that's your Mondo)."],
         ["2. Shell & Last Width:", "Compare your forefoot width against narrow, medium, or wide lasts so toes lightly brush the front without curling."],
-        ["3. Cuff & Socks:", "Wear thin-to-medium merino socksÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âthick cotton socks bunch and hurt response."]
+        ["3. Cuff & Socks:", "Wear thin-to-medium merino socksÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âthick cotton socks bunch and hurt response."]
       ]],
-      ski_matrix: ["Find your height row on the left and follow across to your rider weight columnÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âbeginner/park riders lean 3ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“5 cm shorter, expert/powder skiers lean 3ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“5 cm longer.", MEASURE_DIAGRAMS.snow, [
-        ["1. Height ÃƒÆ’Ã¢â‚¬â€ Weight Intersection:", "Match your standing height on the left with your weight along the top to get your baseline ski length in cm."],
+      ski_matrix: ["Find your height row on the left and follow across to your rider weight columnÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âbeginner/park riders lean 3ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ5 cm shorter, expert/powder skiers lean 3ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ5 cm longer.", MEASURE_DIAGRAMS.snow, [
+        ["1. Height ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Weight Intersection:", "Match your standing height on the left with your weight along the top to get your baseline ski length in cm."],
         ["2. Chin-to-Forehead Check:", "A baseline ski typically lands between your chin and forehead when stood upright on snow."],
-        ["3. Waist & Terrain Adjustment:", "Drop 3ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“5 cm for agile park/mogul turns; add 3ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“5 cm for high-speed carving and deep powder."]
+        ["3. Waist & Terrain Adjustment:", "Drop 3ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ5 cm for agile park/mogul turns; add 3ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ5 cm for high-speed carving and deep powder."]
       ]],
       snowboard: ["Stand tall against a wall and measure floor to chin/nose, paired with rider weight and terrain.", MEASURE_DIAGRAMS.snow, [
-        ["1. Board Length:", "Weight is the biggest factor for board flex and floatÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âstart in the rider weight range first."],
+        ["1. Board Length:", "Weight is the biggest factor for board flex and floatÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âstart in the rider weight range first."],
         ["2. Chin-to-Nose Reference:", "All-mountain boards usually stand between your chin and nose when upright."],
         ["3. Waist Width:", "Match waist width to your boot size so toes and heels don't drag in deep carves."]
       ]],
-      sandals: ["Measure bare feet standing flatÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âfor sandals, slides, and clogs, your toes and heel should sit inside the contoured footbed lip without hanging over.", MEASURE_DIAGRAMS.sandals, [
+      sandals: ["Measure bare feet standing flatÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âfor sandals, slides, and clogs, your toes and heel should sit inside the contoured footbed lip without hanging over.", MEASURE_DIAGRAMS.sandals, [
         ["1. Footbed Length:", "Stand on paper with heel against a wall and measure to the tip of your longest toe."],
-        ["2. Strap & Forefoot Width:", "Measure across the ball of your footÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âsize up if you have a high instep or wide forefoot."],
+        ["2. Strap & Forefoot Width:", "Measure across the ball of your footÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âsize up if you have a high instep or wide forefoot."],
         ["3. Rim Clearance:", "Leave ~0.5 cm at the heel and toes so wet or sandy feet don't rub the outer edge."]
       ]],
-      slippers: ["Measure your bare foot or with your favorite cozy winter lounge socksÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âplush shearling linings feel snug at first and mold to your foot.", MEASURE_DIAGRAMS.footwear, [
+      slippers: ["Measure your bare foot or with your favorite cozy winter lounge socksÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âplush shearling linings feel snug at first and mold to your foot.", MEASURE_DIAGRAMS.footwear, [
         ["1. Heel-to-Toe Length:", "Stand with heel against a wall on a piece of paper and measure to the tip of your longest toe."],
-        ["2. Plush Lining & Width:", "Fleece and shearling interiors add cozy loftÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âsize up if you have wide feet or are between half sizes."],
-        ["3. Heel Cup & Comfort Room:", "Leave ~0.5ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“1 cm of easy slip-on room so your heel sits cleanly inside the footbed."]
+        ["2. Plush Lining & Width:", "Fleece and shearling interiors add cozy loftÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âsize up if you have wide feet or are between half sizes."],
+        ["3. Heel Cup & Comfort Room:", "Leave ~0.5ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ1 cm of easy slip-on room so your heel sits cleanly inside the footbed."]
       ]],
-      footwear: ["Measure both feet late in the day while wearing the socks you plan to wearÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âalways size up to match your longer foot.", MEASURE_DIAGRAMS.footwear, [
+      footwear: ["Measure both feet late in the day while wearing the socks you plan to wearÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âalways size up to match your longer foot.", MEASURE_DIAGRAMS.footwear, [
         ["1. Heel-to-Toe Length:", "Stand with weight evenly distributed, trace both feet, and measure heel to longest toe."],
         ["2. Forefoot Width:", "Measure across the widest part of the ball of your foot, especially for wide feet or trail/hiking socks."],
-        ["3. Toe Room:", "Leave about a thumb's width (~1 cm / 0.4 in) in front of your longest toeÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âespecially on downhill hikes or long runs."]
+        ["3. Toe Room:", "Leave about a thumb's width (~1 cm / 0.4 in) in front of your longest toeÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âespecially on downhill hikes or long runs."]
       ]],
       apparel: ["Lay a well-fitting sweater, jacket, or shirt flat and measure across the chest pit-to-pit and from high shoulder point to bottom hem.", MEASURE_DIAGRAMS.apparel, [
         ["1. Chest Width:", "Measure straight across the chest just under the armholes (or double it for full circumference)."],
         ["2. Body Length:", "Measure from the highest point of the shoulder next to the collar straight down to the bottom hem."],
-        ["3. Sleeve & Layering:", "Measure from shoulder seam to cuffÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âsize up if you plan to layer over hoodies or mid-layers."]
+        ["3. Sleeve & Layering:", "Measure from shoulder seam to cuffÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âsize up if you plan to layer over hoodies or mid-layers."]
       ]]
     };
     const mHint = `${starterMode || ""} ${theme || ""} ${document.title || ""} ${location.pathname || ""}`.toLowerCase(); const mKey = (starterMode && starterMode !== "apparel" && MEASURE_COPY[starterMode]) ? starterMode : /(boot|shoe|slipper|footwear)/.test(mHint) ? "footwear" : (theme === "snow_helmets") ? "helmets" : MEASURE_COPY[theme] ? theme : "apparel";
@@ -872,13 +872,13 @@
         starterTable.innerHTML = `<thead><tr><th>Size</th><th>Palm Circumference</th><th>Hand Length</th></tr></thead><tbody>${mk("mens", m)}${mk("womens", w)}</tbody>`;
       } else if (starterMode === "helmets") {
         const rowsH = [["XS",51,52,20.1,20.5],["S",53,55,20.9,21.7],["M",55,58,21.7,22.8],["L",58,60,22.8,23.6],["XL",60,62,23.6,24.4],["XXL",62,64,24.4,25.2]];
-        starterTable.innerHTML = `<thead><tr><th>Size</th><th>Head Circumference</th><th>Hat Size (US)</th></tr></thead><tbody>${rowsH.map(([s,c1,c2,i1,i2], idx) => tr("", [`<td>${s}</td>`, td(`${c1}ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“${c2} cm`, `${i1}ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“${i2} in`), `<td>${["6 3/8ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“6 1/2","6 5/8ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“6 7/8","6 7/8ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“7 1/4","7 1/4ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“7 1/2","7 1/2ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“7 3/4","7 3/4ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“8"][idx]}</td>`])).join("")}</tbody>`;
+        starterTable.innerHTML = `<thead><tr><th>Size</th><th>Head Circumference</th><th>Hat Size (US)</th></tr></thead><tbody>${rowsH.map(([s,c1,c2,i1,i2], idx) => tr("", [`<td>${s}</td>`, td(`${c1}ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ${c2} cm`, `${i1}ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ${i2} in`), `<td>${["6 3/8ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ6 1/2","6 5/8ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ6 7/8","6 7/8ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ7 1/4","7 1/4ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ7 1/2","7 1/2ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ7 3/4","7 3/4ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ8"][idx]}</td>`])).join("")}</tbody>`;
       } else if (starterMode === "bindings") {
         const bRows = [
-          ["Small (S)","US 6 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 8","USW 6 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 8","24.0 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 26.0 Mondo","9.4 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 10.2 in"],
-          ["Medium (M)","US 8.5 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 10.5","USW 8.5 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 11","26.5 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 28.5 Mondo","10.4 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 11.2 in"],
-          ["Large (L)","US 10.5 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 13","USW 11.5+","28.5 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 31.0 Mondo","11.2 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 12.2 in"],
-          ["X-Large (XL)","US 13 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 15","ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â","31.0 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 33.0 Mondo","12.2 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ 13.0 in"]
+          ["Small (S)","US 6 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 8","USW 6 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 8","24.0 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 26.0 Mondo","9.4 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 10.2 in"],
+          ["Medium (M)","US 8.5 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 10.5","USW 8.5 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 11","26.5 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 28.5 Mondo","10.4 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 11.2 in"],
+          ["Large (L)","US 10.5 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 13","USW 11.5+","28.5 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 31.0 Mondo","11.2 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 12.2 in"],
+          ["X-Large (XL)","US 13 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 15","ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â","31.0 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 33.0 Mondo","12.2 ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ 13.0 in"]
         ];
         starterTable.innerHTML = `<thead><tr><th>Binding Size</th><th>Men's Boot</th><th>Women's Boot</th><th>Boot Sole / Mondo</th></tr></thead><tbody>${bRows.map(([s,m,w,mo,imp]) => tr("", [`<td>${s}</td>`,`<td>${m}</td>`,`<td>${w}</td>`,td(mo, imp)])).join("")}</tbody>`;
       } else if (starterMode === "ski_matrix") {
@@ -899,7 +899,7 @@
           ["188 cm","6 ft 2 in",["","","","","","","","","185","185","185","185","185","186","186","186"]],
           ["193 cm","6 ft 4 in",["","","","","","","","","190+","190+","190+","190+","190+","190+","190+","190+"]]
         ];
-        starterTable.innerHTML = `<thead><tr><th class="fsc-sticky-col" data-val-cm="Height (cm)" data-val-in="Height (ft/in)">Height (cm)</th>${wts.map(([kg,lb]) => `<th data-kg="${kg}" data-lb="${lb}" data-val-cm="${kg} kg" data-val-in="${lb} lb">${kg} kg</th>`).join("")}</tr></thead><tbody>${matrix.map(([hCm,hIn,vals]) => tr("", [`<td class="fsc-sticky-col" data-hcm="${parseFloat(hCm)}" data-val-cm="${hCm}" data-val-in="${hIn}">${hCm}</td>`, ...vals.map(v => `<td>${v || "ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“"}</td>`)])).join("")}</tbody>`;
+        starterTable.innerHTML = `<thead><tr><th class="fsc-sticky-col" data-val-cm="Height (cm)" data-val-in="Height (ft/in)">Height (cm)</th>${wts.map(([kg,lb]) => `<th data-kg="${kg}" data-lb="${lb}" data-val-cm="${kg} kg" data-val-in="${lb} lb">${kg} kg</th>`).join("")}</tr></thead><tbody>${matrix.map(([hCm,hIn,vals]) => tr("", [`<td class="fsc-sticky-col" data-hcm="${parseFloat(hCm)}" data-val-cm="${hCm}" data-val-in="${hIn}">${hCm}</td>`, ...vals.map(v => `<td>${v || "ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ"}</td>`)])).join("")}</tbody>`;
       } else if (starterMode === "pro_footwear") {
         const isSnowB = theme === "snow_boots";
         const isSlip = theme === "slippers";
@@ -1034,12 +1034,12 @@
         const targetRow = bodyRows[bestR];
         if (!targetRow) return;
         let cell = targetRow.cells[bestC];
-        if (!cell || cell.textContent.trim() === "ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“") {
+        if (!cell || cell.textContent.trim() === "ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ") {
           for (let offset = 1; offset < ths.length; offset++) {
             const left = targetRow.cells[bestC - offset];
             const right = targetRow.cells[bestC + offset];
-            if (left && left.textContent.trim() !== "ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“") { cell = left; break; }
-            if (right && right.textContent.trim() !== "ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“") { cell = right; break; }
+            if (left && left.textContent.trim() !== "ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ") { cell = left; break; }
+            if (right && right.textContent.trim() !== "ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ") { cell = right; break; }
           }
         }
         if (cell) {
@@ -1060,7 +1060,7 @@
       visibleRows.forEach((r) => {
         const idx = isFootTheme ? (r.cells.length >= 4 ? 3 : 1) : (isBottoms || theme === "snowboard" ? 0 : 1);
         const raw = r.cells[idx]?.dataset.valCm || r.cells[idx]?.textContent || "";
-        const range = raw.match(/(\d+(?:\.\d+)?)\s*[ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“-]\s*(\d+(?:\.\d+)?)/);
+        const range = raw.match(/(\d+(?:\.\d+)?)\s*[ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ-]\s*(\d+(?:\.\d+)?)/);
         const single = raw.match(/(\d+(?:\.\d+)?)/);
         if (!single) return;
         const num = range ? (parseFloat(range[1]) + parseFloat(range[2])) / 2 : parseFloat(single[1]);
@@ -1070,7 +1070,7 @@
       if (bestRow) {
         bestRow.classList.add("is-best-row");
         bestRow.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        const label = Array.from(bestRow.cells).slice(0, 3).map((c) => c.textContent.trim()).join(" ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ ");
+        const label = Array.from(bestRow.cells).slice(0, 3).map((c) => c.textContent.trim()).join(" ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢ ");
         if (resEl) {
           resEl.hidden = false;
           resEl.innerHTML = `<span class="fsc-match-pill">Best Match</span><span>${label}</span>`;
@@ -1203,4 +1203,3 @@
   ]
 }
 {% endschema %}
-{% endif %}
