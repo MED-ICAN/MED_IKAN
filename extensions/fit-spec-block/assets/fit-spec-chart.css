@@ -1,0 +1,155 @@
+.fsc-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.fsc-unit-toggle {
+  display: inline-flex;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  padding: 2px;
+  background: #f3f4f6;
+}
+
+.fsc-unit-btn {
+  border: 0;
+  background: transparent;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #374151;
+}
+
+.fsc-unit-btn.is-active {
+  background: var(--fsc-accent, #111827);
+  color: #ffffff;
+}
+
+.fsc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.fsc-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid #e6e8ea;
+}
+
+.fsc-table th {
+  background: #f6f6f7;
+  font-weight: 700;
+  font-size: 13px;
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e6e8ea;
+}
+
+.fsc-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.fsc-notes {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  background: #f6f6f7;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #444;
+}
+
+.fsc-placeholder {
+  padding: 12px;
+  border: 1px dashed #8c9196;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #555;
+  background: #fafbfb;
+}
+
+/* Apparel / Knit Stitch styling */
+[data-fsc-category="apparel"] {
+  border-top: 6px solid #7c4d2b;
+  border-bottom: 6px solid #7c4d2b;
+  border-radius: var(--fsc-radius, 12px);
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(124, 77, 43, 0.03) 0px,
+      rgba(124, 77, 43, 0.03) 6px,
+      transparent 6px,
+      transparent 12px
+    ),
+    #ffffff;
+}
+
+[data-fsc-category="apparel"] .fsc-table th {
+  background: #efe2d3;
+  color: #4a2e19;
+  border-bottom: 2px solid #c9a784;
+}
+
+[data-fsc-category="apparel"] .fsc-notes {
+  background: #f7efe6;
+  border-left: 4px solid #7c4d2b;
+  color: #4a2e19;
+}
+
+/* Snow / Ski / Snowboard Boots hybrid styling */
+[data-fsc-category="snow_boots"] {
+  border-top: 6px solid #1d4ed8;
+  border-bottom: 6px solid #92400e;
+  border-radius: var(--fsc-radius, 12px);
+  background: #ffffff;
+}
+
+[data-fsc-category="snow_boots"] .fsc-table th {
+  background: linear-gradient(90deg, #dbeafe 0%, #fef3c7 100%);
+  color: #0f294a;
+  border-bottom: 2px solid #1d4ed8;
+}
+
+/* Snow & Ski Gear styling */
+[data-fsc-category="snowboard"] {
+  border-top: 6px solid #1d4ed8;
+  border-bottom: 6px solid #1e3a8a;
+  border-radius: var(--fsc-radius, 12px);
+  background: #ffffff;
+}
+
+[data-fsc-category="snowboard"] .fsc-table th {
+  background: #dbeafe;
+  color: #1e3a8a;
+  border-bottom: 2px solid #1d4ed8;
+}
+
+/* Running & Everyday Shoes styling */
+[data-fsc-category="shoes"] {
+  border-top: 6px solid #0e7490;
+  border-bottom: 6px solid #0f172a;
+  border-radius: var(--fsc-radius, 12px);
+  background: #ffffff;
+}
+
+[data-fsc-category="shoes"] .fsc-table th {
+  background: #e0f2fe;
+  color: #0f172a;
+  border-bottom: 2px solid #0e7490;
+}
+
+/* Hiking & Trail Boots styling */
+[data-fsc-category="boots"] {
+  border-top: 6px solid #166534;
+  border-bottom: 6px solid #92400e;
+  border-radius: var(--fsc-radius, 12px);
+  background: #ffffff;
+}
+
+[data-fsc-category="boots"] .fsc-table th {
+  background: #dcfce7;
+  color: #14532d;
+  border-bottom: 2px solid #166534;
+}
